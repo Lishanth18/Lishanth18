@@ -89,7 +89,8 @@ button:hover {
 /* 📋 Transaction List */
 .list-container {
   margin: 30px auto;
-  background-color: white;
+  background-color: rgba(20, 20, 233, 0.986);
+  color: white;
   border-radius: 10px;
   width: 320px;
   padding: 20px;
@@ -133,4 +134,7 @@ li.expense {
 
 .delete-btn:hover {
   background-color: darkred;
+}
+body{
+    background-color: black;
 }
